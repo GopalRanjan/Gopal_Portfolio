@@ -2,781 +2,613 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Gopal Ranjan — Senior SDET | AI-Augmented Test Automation</title>
-<meta name="description" content="Gopal Ranjan — Senior SDET with 5.5+ years in Playwright, Selenium, Java & TypeScript. Builder of the GenAI Test Agent — 60%+ faster test authoring.">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Gopal Ranjan — Senior SDET | Quality, Engineered.</title>
+<meta name="description" content="Gopal Ranjan — Senior SDET specializing in Playwright, Selenium, Java &amp; AI-augmented test automation. Builder of the GenAI Test Agent — 60%+ faster test authoring.">
 <meta property="og:type" content="profile">
-<meta property="og:title" content="Gopal Ranjan — Senior SDET | AI-Augmented Test Automation">
-<meta property="og:description" content="5.5+ years in Playwright, Selenium, Java & TypeScript. Built a GenAI Test Agent that cuts test authoring time by 60%+. Open to Senior SDET / QE Lead roles.">
+<meta property="og:title" content="Gopal Ranjan — Senior SDET | Quality, Engineered.">
+<meta property="og:description" content="5.5+ years in Playwright, Selenium, Java &amp; TypeScript. Built a GenAI Test Agent that cuts test authoring time by 60%+.">
 <meta property="og:url" content="https://gopalranjan.github.io/">
 <meta property="og:image" content="https://gopalranjan.github.io/og-image.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Gopal Ranjan — Senior SDET | AI-Augmented Test Automation">
-<meta name="twitter:description" content="5.5+ years in Playwright, Selenium, Java & TypeScript. Built a GenAI Test Agent that cuts test authoring time by 60%+.">
-<meta name="twitter:image" content="https://gopalranjan.github.io/og-image.png"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%230E1620'/%3E%3Ctext x='50' y='68' font-size='58' font-family='monospace' fill='%233ED598' text-anchor='middle'%3E%3E_%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23070809'/%3E%3Ctext x='50' y='68' font-size='56' font-family='monospace' fill='%233EE8A8' text-anchor='middle'%3E%3E_%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-  :root{
-    --ink:#0E1620;
-    --ink-soft:#16202C;
-    --paper:#F5F4EF;
-    --paper-dim:#E9E7DE;
-    --line: rgba(245,244,239,0.12);
-    --line-light: rgba(14,22,32,0.10);
-    --pass:#3ED598;
-    --amber:#E7A94C;
-    --slate:#8B96A3;
-    --slate-dark:#5B6472;
-    --font-display:'Space Grotesk', sans-serif;
-    --font-mono:'IBM Plex Mono', monospace;
-    --font-body:'IBM Plex Sans', sans-serif;
-  }
-  *{box-sizing:border-box; margin:0; padding:0;}
-  html{scroll-behavior:smooth;}
-  body{
-    background:var(--paper);
-    color:var(--ink);
-    font-family:var(--font-body);
-    line-height:1.6;
-    -webkit-font-smoothing:antialiased;
-  }
-  ::selection{ background:var(--pass); color:var(--ink); }
-  a{color:inherit; text-decoration:none;}
-  .wrap{ max-width:1080px; margin:0 auto; padding:0 32px; }
-  @media (max-width:640px){ .wrap{padding:0 20px;} }
+:root{
+  --bg:#07080A;
+  --bg-soft:#0C0E11;
+  --card:#0F1215;
+  --card-hi:#141820;
+  --line: rgba(246,245,240,0.08);
+  --line-hi: rgba(246,245,240,0.18);
+  --paper:#F6F5F0;
+  --pass:#3EE8A8;
+  --pass-dim: rgba(62,232,168,0.12);
+  --amber:#F0B15C;
+  --red:#EC6B5F;
+  --slate:#98A3AF;
+  --slate-dark:#5A6270;
+  --font-display:'Space Grotesk', sans-serif;
+  --font-mono:'IBM Plex Mono', monospace;
+  --font-body:'IBM Plex Sans', sans-serif;
+}
+*{box-sizing:border-box; margin:0; padding:0;}
+html{scroll-behavior:smooth;}
+body{
+  background:#000;
+  color:var(--paper); font-family:var(--font-body);
+  line-height:1.65; -webkit-font-smoothing:antialiased;
+}
+::selection{ background:var(--pass); color:var(--bg); }
+a{color:inherit; text-decoration:none;}
+.wrap{ max-width:1120px; margin:0 auto; padding:0 40px; }
+@media (max-width:640px){ .wrap{padding:0 22px;} }
+img{max-width:100%;}
 
-  /* ---------- SCROLL PROGRESS ---------- */
-  .scrollBar{
-    position:fixed; top:0; left:0; height:2px; width:0%;
-    background:linear-gradient(90deg, var(--pass), var(--amber));
-    z-index:200; transition:width .08s linear;
-  }
+body::after{
+  content:''; position:fixed; inset:0; z-index:300; pointer-events:none;
+  background-image:radial-gradient(rgba(255,255,255,0.018) 1px, transparent 1px);
+  background-size:3px 3px; opacity:.4; mix-blend-mode:overlay;
+}
 
-  /* ---------- NAV ---------- */
-  header.nav{
-    position:fixed; top:0; left:0; right:0; z-index:100;
-    background:rgba(245,244,239,0.86);
-    backdrop-filter:blur(10px);
-    border-bottom:1px solid var(--line-light);
-    transition:box-shadow .25s ease;
-  }
-  header.nav.scrolled{ box-shadow:0 8px 24px -18px rgba(14,22,32,0.35); }
-  .navInner{
-    max-width:1080px; margin:0 auto; padding:0 32px;
-    display:flex; align-items:center; justify-content:space-between;
-    height:64px;
-  }
-  .logo{
-    font-family:var(--font-mono); font-weight:600; font-size:15px;
-    letter-spacing:0.02em; display:flex; align-items:center; gap:9px;
-  }
-  .logoMark{
-    width:28px; height:28px; border-radius:6px; background:var(--ink);
-    color:var(--pass); display:flex; align-items:center; justify-content:center;
-    font-family:var(--font-mono); font-size:12px; font-weight:700; letter-spacing:-0.02em;
-    flex-shrink:0;
-  }
-  .logo .dot{color:var(--pass);}
-  nav.links{ display:flex; gap:28px; font-size:14px; }
-  nav.links a{
-    font-family:var(--font-mono); color:var(--slate-dark);
-    position:relative; padding:4px 0;
-    transition:color .2s ease;
-  }
-  nav.links a:hover{ color:var(--ink); }
-  nav.links a::after{
-    content:''; position:absolute; left:0; bottom:0; height:1px; width:0;
-    background:var(--pass); transition:width .25s ease;
-  }
-  nav.links a:hover::after{ width:100%; }
-  .navCta{
-    font-family:var(--font-mono); font-size:13px;
-    border:1px solid var(--line-light); padding:8px 16px; border-radius:3px;
-    transition:all .2s ease;
-  }
-  .navCta:hover{ background:var(--ink); color:var(--paper); border-color:var(--ink); }
-  .burger{
-    display:none; background:none; border:none; cursor:pointer;
-    flex-direction:column; gap:4px; padding:6px;
-  }
-  .burger span{ width:20px; height:2px; background:var(--ink); transition:all .25s ease; display:block; }
-  .burger.open span:nth-child(1){ transform:translateY(6px) rotate(45deg); }
-  .burger.open span:nth-child(2){ opacity:0; }
-  .burger.open span:nth-child(3){ transform:translateY(-6px) rotate(-45deg); }
-  .mobilePanel{
-    display:none; position:fixed; top:64px; left:0; right:0;
-    background:var(--paper); border-bottom:1px solid var(--line-light);
-    flex-direction:column; padding:10px 32px 20px; gap:2px; z-index:99;
-    box-shadow:0 12px 24px -18px rgba(14,22,32,0.3);
-  }
-  .mobilePanel a{
-    font-family:var(--font-mono); font-size:14.5px; color:var(--ink);
-    padding:12px 0; border-bottom:1px solid var(--line-light);
-  }
-  .mobilePanel.open{ display:flex; }
-  @media (max-width:820px){
-    nav.links{ display:none; }
-    .navCta{ display:none; }
-    .burger{ display:flex; }
-  }
-  @media (min-width:821px){ .mobilePanel{ display:none !important; } }
+.scrollBar{
+  position:fixed; top:0; left:0; height:2px; width:0%;
+  background:linear-gradient(90deg, var(--pass), var(--amber));
+  z-index:400; transition:width .08s linear;
+}
 
-  /* ---------- HERO ---------- */
-  .hero{
-    background:var(--ink);
-    color:var(--paper);
-    padding:150px 0 90px;
-    position:relative;
-    overflow:hidden;
-  }
-  .hero::before{
-    content:'';
-    position:absolute; inset:0;
-    background-image:
-      linear-gradient(var(--line) 1px, transparent 1px),
-      linear-gradient(90deg, var(--line) 1px, transparent 1px);
-    background-size:48px 48px;
-    mask-image:radial-gradient(ellipse 80% 60% at 50% 0%, black 40%, transparent 90%);
-    pointer-events:none;
-  }
-  .heroGrid{
-    position:relative; z-index:1;
-    display:grid; grid-template-columns:1.1fr 0.9fr; gap:56px; align-items:start;
-  }
-  @media (max-width:900px){ .heroGrid{ grid-template-columns:1fr; } }
+/* ---------- NAV ---------- */
+header.nav{
+  position:fixed; top:0; left:0; right:0; z-index:200;
+  background:rgba(7,8,10,0.72); backdrop-filter:blur(14px) saturate(140%);
+  border-bottom:1px solid var(--line); transition:all .3s ease;
+}
+header.nav.scrolled{ box-shadow:0 12px 30px -20px rgba(0,0,0,0.7); background:rgba(7,8,10,0.9); }
+.navInner{
+  max-width:1120px; margin:0 auto; padding:0 40px;
+  display:flex; align-items:center; justify-content:space-between; height:68px;
+}
+.logo{ font-family:var(--font-mono); font-weight:600; font-size:14px; letter-spacing:0.01em; display:flex; align-items:center; gap:10px; }
+.logoMark{
+  width:30px; height:30px; border-radius:8px; background:linear-gradient(135deg, var(--pass), #1FAE7C);
+  color:var(--bg); display:flex; align-items:center; justify-content:center;
+  font-family:var(--font-mono); font-size:13px; font-weight:700; flex-shrink:0;
+}
+.logo .dim{ color:var(--slate-dark); font-weight:400; }
+.tc{ font-family:var(--font-mono); font-size:11.5px; color:var(--slate-dark); letter-spacing:0.05em; display:flex; align-items:center; gap:10px; }
+.tc .rec{ color:var(--red); display:flex; align-items:center; gap:6px; font-weight:600; }
+.tc .rec::before{ content:''; width:6px; height:6px; border-radius:50%; background:var(--red); animation:ping 1.6s infinite; }
+@keyframes ping{ 0%{box-shadow:0 0 0 0 rgba(236,107,95,.55);} 70%{box-shadow:0 0 0 8px rgba(236,107,95,0);} 100%{box-shadow:0 0 0 0 rgba(236,107,95,0);} }
+@media (max-width:900px){ .tc{display:none;} }
 
-  .glowBlob{
-    position:absolute; z-index:0; width:520px; height:520px; right:-120px; top:60px;
-    background:radial-gradient(circle, rgba(62,213,152,0.16) 0%, rgba(62,213,152,0) 70%);
-    pointer-events:none; filter:blur(4px);
-  }
-  .heroFade{ opacity:0; transform:translateY(14px); animation:heroIn .7s ease forwards; }
-  .heroFade.d1{ animation-delay:.05s; } .heroFade.d2{ animation-delay:.15s; }
-  .heroFade.d3{ animation-delay:.25s; } .heroFade.d4{ animation-delay:.35s; }
-  .heroFade.d5{ animation-delay:.45s; } .heroFade.d6{ animation-delay:.3s; }
-  @keyframes heroIn{ to{ opacity:1; transform:translateY(0); } }
+nav.links{ display:flex; gap:30px; font-size:13px; }
+nav.links a{ font-family:var(--font-mono); color:var(--slate); position:relative; padding:6px 0; transition:color .2s ease; }
+nav.links a:hover{ color:var(--paper); }
+nav.links a::after{ content:''; position:absolute; left:0; bottom:0; height:1px; width:0; background:var(--pass); transition:width .25s ease; }
+nav.links a:hover::after{ width:100%; }
+.navCta{ font-family:var(--font-mono); font-size:12.5px; border:1px solid var(--line-hi); padding:9px 16px; border-radius:24px; transition:all .2s ease; }
+.navCta:hover{ background:var(--pass); color:var(--bg); border-color:var(--pass); }
+.burger{ display:none; background:none; border:none; cursor:pointer; flex-direction:column; gap:4px; padding:6px; }
+.burger span{ width:20px; height:2px; background:var(--paper); transition:all .25s ease; display:block; }
+.burger.open span:nth-child(1){ transform:translateY(6px) rotate(45deg); }
+.burger.open span:nth-child(2){ opacity:0; }
+.burger.open span:nth-child(3){ transform:translateY(-6px) rotate(-45deg); }
+.mobilePanel{
+  display:none; position:fixed; top:68px; left:0; right:0; background:var(--bg-soft);
+  border-bottom:1px solid var(--line); flex-direction:column; padding:10px 40px 24px; gap:2px; z-index:199;
+}
+.mobilePanel a{ font-family:var(--font-mono); font-size:14.5px; padding:14px 0; border-bottom:1px solid var(--line); }
+.mobilePanel.open{ display:flex; }
+@media (max-width:900px){ nav.links{ display:none; } .navCta{ display:none; } .burger{ display:flex; } }
+@media (min-width:901px){ .mobilePanel{ display:none !important; } }
 
-  .terminalWrap{ position:relative; }
-  .coverageBadge{
-    position:absolute; top:-16px; right:22px; z-index:2;
-    background:var(--paper); border:1px solid var(--line-light); border-radius:8px;
-    padding:10px 14px; display:flex; align-items:center; gap:10px;
-    box-shadow:0 14px 30px -16px rgba(14,22,32,0.35);
-    animation:heroIn .7s ease forwards; animation-delay:.6s; opacity:0; transform:translateY(14px);
-  }
-  .coverageBadge .ring{ position:relative; width:34px; height:34px; }
-  .coverageBadge .ring svg{ transform:rotate(-90deg); }
-  .coverageBadge b{ font-family:var(--font-display); font-size:13.5px; display:block; }
-  .coverageBadge span{ font-family:var(--font-mono); font-size:9.5px; color:var(--slate-dark); letter-spacing:0.03em; }
-  @media (max-width:900px){ .coverageBadge{ display:none; } }
+/* ---------- HERO ---------- */
+.hero{ padding:150px 0 80px; position:relative; overflow:hidden; background:#000; }
+.heroGrid{ display:grid; grid-template-columns:1.15fr 0.85fr; gap:40px; align-items:start; position:relative; z-index:1; }
+@media (max-width:980px){ .heroGrid{ grid-template-columns:1fr; } }
 
-  .badge{
-    display:inline-flex; align-items:center; gap:8px;
-    font-family:var(--font-mono); font-size:12px; letter-spacing:0.04em;
-    color:var(--pass); border:1px solid rgba(62,213,152,0.35);
-    background:rgba(62,213,152,0.06);
-    padding:6px 12px; border-radius:20px; margin-bottom:28px;
-  }
-  .badge .ping{
-    width:7px; height:7px; border-radius:50%; background:var(--pass);
-    box-shadow:0 0 0 0 rgba(62,213,152,0.6);
-    animation:ping 1.8s infinite;
-  }
-  @keyframes ping{
-    0%{ box-shadow:0 0 0 0 rgba(62,213,152,0.55); }
-    70%{ box-shadow:0 0 0 8px rgba(62,213,152,0); }
-    100%{ box-shadow:0 0 0 0 rgba(62,213,152,0); }
-  }
+.recStrip{
+  position:relative; z-index:1; display:inline-flex; align-items:center; gap:10px; font-family:var(--font-mono); font-size:11.5px;
+  color:var(--slate-dark); margin-bottom:34px; letter-spacing:0.04em; border:1px solid var(--line); padding:7px 14px 7px 10px; border-radius:24px;
+}
+.recStrip .rec{ color:var(--red); display:flex; align-items:center; gap:5px; font-weight:600; }
+.recStrip .rec::before{ content:''; width:6px; height:6px; border-radius:50%; background:var(--red); animation:ping 1.4s infinite; }
 
-  .hero h1{
-    font-family:var(--font-display);
-    font-weight:700;
-    font-size:clamp(42px, 6vw, 68px);
-    line-height:1.04;
-    letter-spacing:-0.01em;
-    position:relative;
-    display:inline-block;
-  }
-  .hero h1::after{
-    content:'';
-    position:absolute; left:2px; bottom:-14px; height:4px; width:72px; border-radius:2px;
-    background:linear-gradient(120deg, var(--pass) 0%, var(--amber) 45%, var(--pass) 100%);
-    background-size:200% auto;
-    animation:gradientShift 5s ease infinite;
-  }
-  .hero .role{
-    font-family:var(--font-mono); font-size:16px; color:var(--slate);
-    margin-top:28px; letter-spacing:0.01em;
-  }
-  .hero p.lede{
-    margin-top:22px; font-size:16.5px; color:rgba(245,244,239,0.78);
-    max-width:520px;
-  }
-  .heroCtas{ display:flex; gap:14px; margin-top:34px; flex-wrap:wrap; }
-  .btn{
-    font-family:var(--font-mono); font-size:13.5px;
-    padding:12px 22px; border-radius:3px; display:inline-flex; align-items:center; gap:8px;
-    transition:all .2s ease; cursor:pointer; border:1px solid transparent;
-  }
-  .btnPrimary{ background:var(--pass); color:var(--ink); font-weight:600; }
-  .btnPrimary:hover{ background:#5EE3AC; transform:translateY(-1px); }
-  .btnGhost{ border-color:rgba(245,244,239,0.25); color:var(--paper); }
-  .btnGhost:hover{ border-color:var(--paper); }
-  .btnResume{
-    background:transparent; color:var(--paper); border:1px solid rgba(245,244,239,0.28);
-    position:relative; overflow:hidden;
-  }
-  .btnResume:hover{ border-color:var(--pass); color:var(--pass); }
+.heroFade{ opacity:0; transform:translateY(16px); animation:heroIn .8s cubic-bezier(.2,.8,.2,1) forwards; position:relative; z-index:1;}
+.heroFade.d1{ animation-delay:.05s; } .heroFade.d2{ animation-delay:.16s; }
+.heroFade.d3{ animation-delay:.28s; } .heroFade.d4{ animation-delay:.4s; } .heroFade.d5{ animation-delay:.5s; }
+@keyframes heroIn{ to{ opacity:1; transform:translateY(0); } }
 
-  /* ---------- VALUE STRIP ---------- */
-  .valueStrip{ background:var(--ink); border-top:1px solid var(--line); padding:0; }
-  .valueGrid{
-    display:grid; grid-template-columns:repeat(3,1fr);
-    max-width:1080px; margin:0 auto;
-  }
-  @media (max-width:820px){ .valueGrid{ grid-template-columns:1fr; } }
-  .valueItem{
-    padding:26px 32px; display:flex; gap:14px; align-items:flex-start;
-    border-left:1px solid var(--line);
-  }
-  .valueItem:first-child{ border-left:none; }
-  @media (max-width:820px){ .valueItem{ border-left:none; border-top:1px solid var(--line); } .valueItem:first-child{ border-top:none; } }
-  .valueItem .vIcon{
-    font-family:var(--font-mono); color:var(--pass); font-size:15px; margin-top:1px;
-  }
-  .valueItem b{
-    display:block; font-family:var(--font-display); font-size:14.5px; color:var(--paper); margin-bottom:3px;
-  }
-  .valueItem span{ font-size:13px; color:var(--slate); line-height:1.5; }
+.heroName{
+  font-family:var(--font-display); font-weight:700; letter-spacing:-0.02em;
+  font-size:clamp(56px,9vw,118px); line-height:0.92;
+}
+.heroName .l1{ color:var(--paper); display:block; }
+.heroName .l2{
+  display:block; color:transparent; -webkit-text-stroke:1.5px var(--pass);
+}
+.heroHandle{ font-family:var(--font-mono); font-size:17px; color:var(--slate); margin-top:26px; }
+.heroHandle b{ color:var(--pass); font-weight:600; }
+.hero p.lede{ margin-top:26px; font-size:18px; color:rgba(246,245,240,0.7); max-width:600px; line-height:1.7; }
 
-  .statRow{ display:flex; gap:34px; margin-top:48px; flex-wrap:wrap; }
-  .statRow .stat b{
-    display:block; font-family:var(--font-display); font-size:28px; color:var(--paper);
-  }
-  .statRow .stat span{
-    font-family:var(--font-mono); font-size:11.5px; color:var(--slate); letter-spacing:0.03em;
-  }
+.heroCtas{ display:flex; gap:14px; margin-top:40px; flex-wrap:wrap; }
+.btn{ font-family:var(--font-mono); font-size:14px; font-weight:600; padding:16px 28px; border-radius:8px; display:inline-flex; align-items:center; gap:9px; transition:all .22s cubic-bezier(.2,.8,.2,1); cursor:pointer; border:1px solid transparent; }
+.btnPrimary{ background:var(--pass); color:var(--bg); box-shadow:0 8px 24px -8px rgba(62,232,168,0.5); }
+.btnPrimary:hover{ background:#5EF0BC; transform:translateY(-2px); box-shadow:0 14px 30px -10px rgba(62,232,168,0.6); }
+.btnGhost{ border-color:var(--line-hi); color:var(--paper); }
+.btnGhost:hover{ border-color:var(--pass); color:var(--pass); transform:translateY(-2px); }
 
-  /* terminal panel */
-  .terminal{
-    background:var(--ink-soft);
-    border:1px solid var(--line);
-    border-radius:8px;
-    overflow:hidden;
-    box-shadow:0 30px 60px -20px rgba(0,0,0,0.5);
-  }
-  .terminalBar{
-    display:flex; align-items:center; gap:8px;
-    padding:11px 14px; border-bottom:1px solid var(--line);
-    background:rgba(245,244,239,0.02);
-  }
-  .terminalBar .tbDot{ width:10px; height:10px; border-radius:50%; }
-  .tbDot.r{background:#E5645A;} .tbDot.y{background:#E7B94C;} .tbDot.g{background:#3ED598;}
-  .terminalBar span{
-    margin-left:8px; font-family:var(--font-mono); font-size:11.5px; color:var(--slate);
-  }
-  .terminalBody{
-    padding:20px 18px 24px;
-    font-family:var(--font-mono); font-size:13px; line-height:1.9;
-    min-height:280px;
-    color:#D7DEE6;
-  }
-  .terminalBody .prompt{ color:var(--pass); }
-  .terminalBody .path{ color:var(--amber); }
-  .terminalBody .passLine{ color:var(--pass); }
-  .terminalBody .dim{ color:var(--slate); }
-  .terminalBody .cursor{
-    display:inline-block; width:7px; height:14px; background:var(--pass);
-    vertical-align:middle; animation:blink 1s step-end infinite;
-  }
-  @keyframes blink{ 50%{ opacity:0; } }
+.statRow{ display:flex; gap:52px; margin-top:64px; position:relative; z-index:1; flex-wrap:wrap; }
+.stat b{ display:block; font-family:var(--font-display); font-size:44px; letter-spacing:-0.02em; line-height:1; }
+.stat b sup{ font-size:20px; color:var(--pass); font-weight:600; top:-0.6em; }
+.stat span{ font-family:var(--font-mono); font-size:10.5px; color:var(--slate-dark); letter-spacing:0.06em; text-transform:uppercase; margin-top:10px; display:block; }
 
-  /* ---------- SECTION shell ---------- */
-  section{ padding:96px 0; }
-  .eyebrow{
-    font-family:var(--font-mono); font-size:12.5px; letter-spacing:0.08em;
-    color:var(--slate-dark); text-transform:uppercase; margin-bottom:14px;
-    display:flex; align-items:center; gap:10px;
-  }
-  .eyebrow::before{ content:''; width:22px; height:1px; background:var(--pass); }
-  .sectionTitle{
-    font-family:var(--font-display); font-weight:600;
-    font-size:clamp(26px,3.4vw,36px); letter-spacing:-0.01em; max-width:640px;
-  }
-  .sectionSub{ color:var(--slate-dark); max-width:560px; margin-top:14px; font-size:15.5px; }
+/* frame scrubber card */
+.scrubCard{
+  background:var(--card); border:1px solid var(--line); border-radius:14px; padding:22px 22px 18px;
+  box-shadow:0 40px 80px -30px rgba(0,0,0,0.8);
+}
+.scrubHead{ display:flex; justify-content:space-between; align-items:flex-start; gap:12px; margin-bottom:18px; flex-wrap:wrap; }
+.scrubTitle{ font-family:var(--font-mono); font-size:11px; letter-spacing:0.06em; text-transform:uppercase; color:var(--slate); display:flex; align-items:center; gap:8px; max-width:230px; line-height:1.6; }
+.scrubTitle .liveDot{ width:7px; height:7px; border-radius:50%; background:var(--pass); flex-shrink:0; }
+.scrubMeta{ display:flex; gap:18px; text-align:right; }
+.scrubMeta div{ font-family:var(--font-mono); }
+.scrubMeta b{ display:block; font-size:14px; color:var(--paper); }
+.scrubMeta span{ font-size:9.5px; color:var(--slate-dark); text-transform:uppercase; letter-spacing:0.04em; }
+.scrubChartBox{ position:relative; }
+.scrubAnnotation{
+  position:absolute; font-family:var(--font-mono); font-size:10.5px; color:var(--pass);
+  background:rgba(62,232,168,0.12); border:1px solid rgba(62,232,168,0.35); padding:4px 10px; border-radius:6px;
+  white-space:nowrap;
+}
+.frameStrip{ display:flex; gap:5px; margin-top:14px; }
+.frameTab{
+  flex:1; text-align:center; font-family:var(--font-mono); font-size:9.5px; color:var(--slate-dark);
+  border:1px solid var(--line); border-radius:4px; padding:7px 2px; transition:all .2s ease;
+}
+.frameTab.active{ border-color:var(--pass); color:var(--pass); background:rgba(62,232,168,0.08); }
+.scrubHint{ text-align:right; font-family:var(--font-mono); font-size:10.5px; color:var(--slate-dark); margin-top:12px; }
+@media (max-width:980px){ .scrubCard{ margin-top:20px; } }
 
-  /* ---------- ABOUT ---------- */
-  .aboutGrid{
-    display:grid; grid-template-columns:1fr 1fr; gap:56px; margin-top:44px;
-  }
-  @media (max-width:820px){ .aboutGrid{ grid-template-columns:1fr; } }
-  .aboutGrid p{ font-size:15.5px; color:#333; margin-bottom:16px; }
-  .aboutSide{
-    border-left:2px solid var(--line-light); padding-left:24px;
-  }
-  .infoRow{ display:flex; justify-content:space-between; padding:12px 0; border-bottom:1px solid var(--line-light); font-size:14px; }
-  .infoRow span:first-child{ font-family:var(--font-mono); color:var(--slate-dark); }
-  .infoRow span:last-child{ font-weight:500; text-align:right; }
+/* ---------- SECTION shell ---------- */
+section{ padding:110px 0; position:relative; }
+.secHead{ display:flex; align-items:center; gap:14px; margin-bottom:6px; flex-wrap:wrap; }
+.secNum{ font-family:var(--font-mono); font-size:12px; color:var(--pass); border:1px solid var(--pass-dim); background:var(--pass-dim); padding:3px 9px; border-radius:20px; }
+.secTag{ font-family:var(--font-mono); font-size:11.5px; letter-spacing:0.1em; text-transform:uppercase; color:var(--slate-dark); }
+.secTC{ margin-left:auto; font-family:var(--font-mono); font-size:11px; color:var(--slate-dark); }
+.sectionTitle{ font-family:var(--font-display); font-weight:600; font-size:clamp(28px,3.8vw,42px); letter-spacing:-0.015em; max-width:700px; margin-top:16px; line-height:1.15;}
+.sectionTitle em{ font-style:normal; color:var(--pass); }
+.sectionSub{ color:var(--slate); max-width:580px; margin-top:16px; font-size:16px; line-height:1.7; }
 
-  /* ---------- SKILLS ---------- */
-  .skillsGrid{
-    margin-top:44px;
-    display:grid; grid-template-columns:repeat(3,1fr); gap:1px;
-    background:var(--line-light);
-    border:1px solid var(--line-light);
-  }
-  @media (max-width:820px){ .skillsGrid{ grid-template-columns:repeat(2,1fr); } }
-  @media (max-width:560px){ .skillsGrid{ grid-template-columns:1fr; } }
-  .skillCard{ background:var(--paper); padding:24px 22px; }
-  .skillCard h4{
-    font-family:var(--font-mono); font-size:12px; letter-spacing:0.06em;
-    text-transform:uppercase; color:var(--pass); margin-bottom:14px;
-  }
-  .chipRow{ display:flex; flex-wrap:wrap; gap:8px; }
-  .chip{
-    font-family:var(--font-mono); font-size:12.5px;
-    border:1px solid var(--line-light); padding:5px 10px; border-radius:3px;
-    color:var(--ink); transition:all .18s ease;
-  }
-  .chip:hover{ border-color:var(--pass); background:rgba(62,213,152,0.08); transform:translateY(-1px); }
-  .stageNode{ transition:box-shadow .25s ease; }
-  .stage:hover .stageNode{ box-shadow:0 0 0 5px rgba(62,213,152,0.14); }
+.reveal{ opacity:0; transform:translateY(20px); transition:opacity .7s cubic-bezier(.2,.8,.2,1), transform .7s cubic-bezier(.2,.8,.2,1); }
+.reveal.in{ opacity:1; transform:translateY(0); }
 
-  /* ---------- EXPERIENCE (pipeline) ---------- */
-  .pipeline{ margin-top:52px; position:relative; }
-  .pipeline::before{
-    content:''; position:absolute; left:11px; top:6px; bottom:6px; width:1px;
-    background:repeating-linear-gradient(to bottom, var(--line-light) 0 6px, transparent 6px 12px);
-  }
-  .stage{ position:relative; padding-left:44px; margin-bottom:52px; }
-  .stage:last-child{ margin-bottom:0; }
-  .stageNode{
-    position:absolute; left:0; top:2px; width:24px; height:24px; border-radius:50%;
-    background:var(--paper); border:2px solid var(--pass);
-    display:flex; align-items:center; justify-content:center;
-  }
-  .stageNode::after{ content:'✓'; color:var(--pass); font-size:12px; font-weight:700; }
-  .stageHead{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:6px; align-items:baseline; }
-  .stageHead h3{ font-family:var(--font-display); font-size:19px; font-weight:600; }
-  .stageHead .stageDate{ font-family:var(--font-mono); font-size:12.5px; color:var(--slate-dark); }
-  .stageRole{ font-family:var(--font-mono); font-size:13px; color:var(--pass); margin-top:4px; }
-  .stage ul{ margin:14px 0 0; padding-left:18px; }
-  .stage li{ font-size:14.5px; color:#333; margin-bottom:7px; }
-  .stage .chipRow{ margin-top:14px; }
+/* ---------- ABOUT ---------- */
+.aboutGrid{ display:grid; grid-template-columns:1.2fr 0.8fr; gap:60px; margin-top:50px; }
+@media (max-width:900px){ .aboutGrid{ grid-template-columns:1fr; } }
+.aboutGrid p{ font-size:16px; color:rgba(246,245,240,0.72); margin-bottom:18px; line-height:1.75; }
+.aboutSide{ background:var(--card); border:1px solid var(--line); border-radius:14px; padding:28px; height:fit-content; }
+.infoRow{ display:flex; justify-content:space-between; gap:10px; padding:14px 0; border-bottom:1px solid var(--line); font-size:13.5px; }
+.infoRow:last-child{ border-bottom:none; padding-bottom:0; }
+.infoRow:first-child{ padding-top:0; }
+.infoRow span:first-child{ font-family:var(--font-mono); color:var(--slate-dark); }
+.infoRow span:last-child{ font-weight:500; text-align:right; }
+.codeBlock{
+  margin-top:26px; background:var(--card); border:1px solid var(--line); border-radius:12px;
+  padding:20px 22px; font-family:var(--font-mono); font-size:12.5px; color:var(--slate); line-height:1.9;
+  overflow-x:auto; position:relative;
+}
+.codeBlock::before{ content:'●  ●  ●'; display:block; color:var(--slate-dark); font-size:10px; letter-spacing:3px; margin-bottom:12px; }
+.codeBlock .k{ color:var(--amber); } .codeBlock .s{ color:var(--pass); } .codeBlock .c{ color:var(--slate-dark); }
 
-  /* ---------- PROJECTS ---------- */
-  .projGrid{ margin-top:28px; display:grid; grid-template-columns:repeat(2,1fr); gap:22px; }
-  @media (max-width:720px){ .projGrid{ grid-template-columns:1fr; } }
-  .projCard{
-    border:1px solid var(--line-light); border-radius:6px; padding:26px;
-    background:var(--paper); transition:all .25s ease; position:relative; overflow:hidden;
-  }
-  .projCard:hover{ border-color:var(--pass); transform:translateY(-3px); box-shadow:0 16px 30px -18px rgba(14,22,32,0.25); }
-  .projTag{ font-family:var(--font-mono); font-size:11px; color:var(--amber); letter-spacing:0.05em; text-transform:uppercase; }
-  .projCard h3{ font-family:var(--font-display); font-size:19px; margin:10px 0 10px; }
-  .projCard p{ font-size:14.5px; color:var(--slate-dark); margin-bottom:16px; }
+/* ---------- CURVE ---------- */
+.curveWrap{ margin-top:60px; position:relative; background:var(--card); border:1px solid var(--line); border-radius:16px; padding:36px 32px 28px; }
+.curveSvgBox{ width:100%; overflow-x:auto; }
+.curveLegend{ display:flex; gap:26px; margin-top:22px; font-family:var(--font-mono); font-size:11.5px; color:var(--slate); flex-wrap:wrap; padding-top:20px; border-top:1px solid var(--line); }
+.curveLegend .dot{ display:inline-block; width:9px; height:9px; border-radius:50%; margin-right:7px; }
+.curveLegend .dot.pass{ background:var(--pass); }
+.curveLegend .dot.amber{ background:var(--amber); }
 
-  .metricRow{ display:flex; flex-wrap:wrap; gap:8px; margin-bottom:16px; }
-  .metricBadge{
-    font-family:var(--font-mono); font-size:12px; font-weight:600;
-    background:var(--ink); color:var(--pass);
-    border-radius:4px; padding:6px 10px;
-    display:inline-flex; align-items:center; gap:5px;
-  }
-  .metricBadge .num{ color:var(--paper); }
+/* ---------- TOOLKIT ---------- */
+.toolkitGrid{ margin-top:50px; display:grid; grid-template-columns:repeat(3,1fr); gap:14px; }
+@media (max-width:820px){ .toolkitGrid{ grid-template-columns:repeat(2,1fr); } }
+@media (max-width:560px){ .toolkitGrid{ grid-template-columns:1fr; } }
+.toolCard{ background:var(--card); border:1px solid var(--line); border-radius:12px; padding:26px 24px; transition:all .25s ease; }
+.toolCard:hover{ border-color:var(--line-hi); background:var(--card-hi); transform:translateY(-3px); }
+.toolCard h4{ font-family:var(--font-mono); font-size:11.5px; letter-spacing:0.07em; text-transform:uppercase; color:var(--pass); margin-bottom:6px; }
+.toolCard .count{ font-family:var(--font-mono); font-size:10.5px; color:var(--slate-dark); margin-bottom:16px; display:block; }
+.chipRow{ display:flex; flex-wrap:wrap; gap:8px; }
+.chip{ font-family:var(--font-mono); font-size:12px; border:1px solid var(--line-hi); padding:6px 12px; border-radius:20px; color:var(--paper); transition:all .18s ease; }
+.chip:hover{ border-color:var(--pass); color:var(--pass); background:var(--pass-dim); }
 
-  .projLinks{ display:flex; gap:10px; margin-top:18px; flex-wrap:wrap; }
-  .projLinks a{
-    font-family:var(--font-mono); font-size:12.5px;
-    border:1px solid var(--line-light); border-radius:4px; padding:8px 14px;
-    display:inline-flex; align-items:center; gap:6px; transition:all .2s ease;
-  }
-  .projLinks a:hover{ border-color:var(--pass); background:rgba(62,213,152,0.08); }
-  .projLinks a.primary{ background:var(--ink); color:var(--paper); border-color:var(--ink); }
-  .projLinks a.primary:hover{ background:var(--pass); color:var(--ink); border-color:var(--pass); }
+/* ---------- TIMELINE ---------- */
+.pipeline{ margin-top:56px; position:relative; }
+.pipeline::before{ content:''; position:absolute; left:9px; top:10px; bottom:10px; width:1px; background:linear-gradient(var(--pass), var(--line) 90%); }
+.stage{ position:relative; padding-left:44px; padding-bottom:58px; }
+.stage:last-child{ padding-bottom:0; }
+.stageNode{ position:absolute; left:0; top:6px; width:19px; height:19px; border-radius:50%; background:var(--bg); border:2px solid var(--pass); box-shadow:0 0 0 5px rgba(62,232,168,0.08); }
+.stageCard{ background:var(--card); border:1px solid var(--line); border-radius:14px; padding:28px 30px; transition:border-color .25s ease; }
+.stageCard:hover{ border-color:var(--line-hi); }
+.stageMeta{ display:flex; gap:14px; align-items:center; flex-wrap:wrap; font-family:var(--font-mono); font-size:11.5px; color:var(--slate-dark); margin-bottom:12px; letter-spacing:0.03em; }
+.domainTag{
+  font-family:var(--font-mono); font-size:10.5px; letter-spacing:0.06em; text-transform:uppercase;
+  padding:6px 14px; border-radius:20px; font-weight:600; display:inline-flex; align-items:center; gap:6px;
+}
+.domainTag.finance{ background:rgba(62,232,168,0.12); color:var(--pass); border:1px solid rgba(62,232,168,0.32); box-shadow:0 0 16px -4px rgba(62,232,168,0.35); }
+.domainTag.healthcare{ background:rgba(240,177,92,0.12); color:var(--amber); border:1px solid rgba(240,177,92,0.32); box-shadow:0 0 16px -4px rgba(240,177,92,0.35); }
+.domainTag.telecom{ background:rgba(139,150,238,0.12); color:#8B96EE; border:1px solid rgba(139,150,238,0.32); box-shadow:0 0 16px -4px rgba(139,150,238,0.35); }
+.stageHead{ display:flex; justify-content:space-between; align-items:baseline; gap:14px; flex-wrap:wrap; }
+.stageHead h3{ font-family:var(--font-display); font-size:21px; font-weight:600; }
+.stageDate{ font-family:var(--font-mono); font-size:12px; color:var(--slate-dark); white-space:nowrap; }
+.stageRole{ font-family:var(--font-mono); font-size:12.5px; color:var(--pass); margin:8px 0 16px; }
+.stage ul{ padding-left:20px; color:rgba(246,245,240,0.72); font-size:14.5px; line-height:1.7; }
+.stage li{ margin-bottom:10px; }
+.stage .chipRow{ margin-top:18px; }
 
-  /* Featured card */
-  .featuredCard{
-    grid-column:1 / -1;
-    position:relative; border-radius:8px; padding:2px;
-    background:linear-gradient(135deg, var(--pass), var(--amber), var(--pass));
-    background-size:200% 200%;
-    animation:gradientShift 6s ease infinite;
-  }
-  @keyframes gradientShift{
-    0%{ background-position:0% 50%; } 50%{ background-position:100% 50%; } 100%{ background-position:0% 50%; }
-  }
-  .featuredInner{
-    background:var(--ink); color:var(--paper); border-radius:7px;
-    padding:38px 36px;
-  }
-  .featuredBadge{
-    display:inline-flex; align-items:center; gap:7px;
-    font-family:var(--font-mono); font-size:11.5px; letter-spacing:0.05em;
-    color:var(--amber); text-transform:uppercase; margin-bottom:14px;
-  }
-  .featuredInner h3{ font-family:var(--font-display); font-size:28px; margin-bottom:12px; }
-  .featuredInner p.desc{ font-size:15.5px; color:rgba(245,244,239,0.75); max-width:640px; margin-bottom:22px; }
-  .featuredInner .metricBadge{ background:rgba(245,244,239,0.08); }
-  .featuredInner .metricBadge .num{ color:var(--pass); }
-  .featuredInner .chip{ border-color:rgba(245,244,239,0.18); color:var(--paper); }
-  .featuredInner .chip:hover{ border-color:var(--pass); }
+/* ---------- PROJECTS ---------- */
+.projGrid{ margin-top:50px; display:grid; grid-template-columns:repeat(2,1fr); gap:20px; }
+@media (max-width:820px){ .projGrid{ grid-template-columns:1fr; } }
+.featuredCard{ grid-column:1 / -1; background:linear-gradient(135deg, rgba(62,232,168,0.1), rgba(240,177,92,0.03)); border:1px solid rgba(62,232,168,0.3); border-radius:16px; padding:38px; position:relative; overflow:hidden; }
+.featuredBadge{ display:inline-block; font-family:var(--font-mono); font-size:11px; color:var(--bg); letter-spacing:0.06em; text-transform:uppercase; margin-bottom:14px; background:var(--pass); padding:5px 12px; border-radius:20px; font-weight:600; }
+.featuredCard h3{ font-family:var(--font-display); font-size:26px; margin-bottom:12px; }
+.featuredCard .desc{ color:rgba(246,245,240,0.72); font-size:15.5px; max-width:700px; margin-bottom:22px; line-height:1.7; }
+.metricRow{ display:flex; gap:10px; flex-wrap:wrap; margin-bottom:20px; }
+.metricBadge{ font-family:var(--font-mono); font-size:12px; border:1px solid var(--line-hi); padding:7px 14px; border-radius:20px; color:var(--slate); background:rgba(0,0,0,0.2); }
+.metricBadge .num{ color:var(--pass); font-weight:700; }
+.archFlow{ display:flex; align-items:center; gap:8px; flex-wrap:wrap; margin-bottom:20px; font-family:var(--font-mono); font-size:11.5px; }
+.archStep{ border:1px solid var(--line-hi); padding:7px 12px; border-radius:6px; color:var(--paper); background:rgba(0,0,0,0.2); }
+.archArrow{ color:var(--slate-dark); }
+.projLinks a{ font-family:var(--font-mono); font-size:12.5px; color:var(--pass); border-bottom:1px solid transparent; }
+.projLinks a:hover{ border-color:var(--pass); }
+.projCard{ background:var(--card); border:1px solid var(--line); border-radius:14px; padding:28px; display:flex; flex-direction:column; transition:all .25s ease; }
+.projCard:hover{ border-color:var(--line-hi); transform:translateY(-3px); }
+.projTag{ font-family:var(--font-mono); font-size:10.5px; letter-spacing:0.07em; text-transform:uppercase; color:var(--amber); margin-bottom:12px; }
+.projCard h3{ font-family:var(--font-display); font-size:18px; margin-bottom:10px; }
+.projCard p{ font-size:14px; color:var(--slate); margin-bottom:16px; flex-grow:1; line-height:1.65; }
+.projCard .chipRow{ margin-bottom:16px; }
 
-  /* Architecture flow */
-  .archFlow{
-    display:flex; align-items:center; flex-wrap:wrap; gap:0;
-    margin:26px 0 24px; padding:20px; border-radius:6px;
-    background:rgba(245,244,239,0.04); border:1px solid var(--line);
-  }
-  .archStep{
-    font-family:var(--font-mono); font-size:12.5px; text-align:center;
-    background:rgba(62,213,152,0.08); border:1px solid rgba(62,213,152,0.3);
-    color:var(--pass); border-radius:5px; padding:10px 14px; white-space:nowrap;
-  }
-  .archArrow{ color:var(--slate); font-size:16px; padding:0 10px; }
-  @media (max-width:720px){
-    .archFlow{ flex-direction:column; align-items:flex-start; }
-    .archArrow{ transform:rotate(90deg); padding:6px 0 6px 14px; }
-  }
+/* ---------- HIGHLIGHTS ---------- */
+.highlightGrid{ margin-top:50px; display:grid; grid-template-columns:repeat(4,1fr); gap:14px; }
+@media (max-width:820px){ .highlightGrid{ grid-template-columns:repeat(2,1fr); } }
+.hlCard{ background:var(--card); border:1px solid var(--line); border-radius:14px; padding:28px 22px; text-align:left; transition:all .25s ease; }
+.hlCard:hover{ border-color:var(--pass); transform:translateY(-3px); }
+.hlCard b{ display:block; font-family:var(--font-display); font-size:28px; color:var(--pass); letter-spacing:-0.01em; }
+.hlCard span{ font-family:var(--font-mono); font-size:11px; color:var(--slate-dark); display:block; margin-top:8px; line-height:1.5;}
+.certAwardGrid{ margin-top:54px; display:grid; grid-template-columns:1fr 1fr 1fr; gap:20px; }
+@media (max-width:980px){ .certAwardGrid{ grid-template-columns:1fr 1fr; } }
+@media (max-width:640px){ .certAwardGrid{ grid-template-columns:1fr; } }
+.certAwardCard{ background:var(--card); border:1px solid var(--line); border-radius:14px; padding:30px; }
+.certsLabel{ font-family:var(--font-mono); font-size:11.5px; letter-spacing:0.07em; text-transform:uppercase; color:var(--pass); margin-bottom:18px; }
+.certAwardCard ul{ list-style:none; }
+.certAwardCard li{ font-size:14.5px; color:rgba(246,245,240,0.72); padding:12px 0; border-bottom:1px solid var(--line); position:relative; padding-left:20px;}
+.certAwardCard li:last-child{ border-bottom:none; padding-bottom:0; }
+.certAwardCard li::before{ content:'▸'; position:absolute; left:0; color:var(--pass); }
 
-  /* ---------- CERTS ---------- */
-  .certs{ margin-top:40px; display:grid; grid-template-columns:1fr 1fr; gap:40px; }
-  @media (max-width:720px){ .certs{ grid-template-columns:1fr; } }
-  .certs ul{ list-style:none; }
-  .certs li{
-    font-size:14.5px; padding:11px 0; border-bottom:1px solid var(--line-light);
-    display:flex; gap:10px;
-  }
-  .certs li::before{ content:'▹'; color:var(--pass); font-family:var(--font-mono); }
-  .certsLabel{ font-family:var(--font-mono); font-size:12px; letter-spacing:0.06em; text-transform:uppercase; color:var(--slate-dark); margin-bottom:6px; }
+/* ---------- CONTACT ---------- */
+.contactSection{ background:var(--bg-soft); border-top:1px solid var(--line); position:relative; overflow:hidden; }
+.contactSection::before{ content:''; position:absolute; width:600px; height:600px; border-radius:50%; background:radial-gradient(circle, rgba(62,232,168,0.08), transparent 70%); top:-200px; right:-200px; pointer-events:none; }
+.contactSection h2{ font-family:var(--font-display); font-size:clamp(30px,4.4vw,48px); max-width:700px; margin-top:16px; line-height:1.15;}
+.contactSection h2 em{ font-style:normal; color:var(--pass); }
+.contactSection p{ color:var(--slate); margin-top:18px; max-width:540px; font-size:16px; line-height:1.7; }
+.contactLinks{ display:flex; flex-wrap:wrap; gap:14px; margin-top:38px; }
+.contactLinks a, .copyEmailBtn{
+  font-family:var(--font-mono); font-size:13px; border:1px solid var(--line-hi); padding:13px 20px; border-radius:8px;
+  transition:all .22s ease; background:var(--card); color:var(--paper); cursor:pointer; display:inline-flex; align-items:center; gap:9px;
+}
+.contactLinks a:hover, .copyEmailBtn:hover{ border-color:var(--pass); color:var(--pass); transform:translateY(-2px); }
+.copyHint{ font-size:10px; color:var(--slate-dark); }
+.copyEmailBtn.copied{ border-color:var(--pass); color:var(--pass); }
+footer{ text-align:center; padding:34px 0 46px; font-family:var(--font-mono); font-size:11.5px; color:var(--slate-dark); position:relative; }
 
-  /* ---------- CONTACT ---------- */
-  .contactSection{ background:var(--ink); color:var(--paper); }
-  .contactInner{ text-align:center; padding:20px 0 10px; }
-  .contactInner .eyebrow{ justify-content:center; color:var(--slate); }
-  .contactInner .eyebrow::before{ display:none; }
-  .contactInner h2{
-    font-family:var(--font-display); font-weight:600;
-    font-size:clamp(28px,4.4vw,44px); max-width:680px; margin:0 auto 18px;
-  }
-  .contactInner > p{ color:var(--slate); max-width:480px; margin:0 auto 40px; font-size:15.5px; }
-  .contactLinks{ display:flex; justify-content:center; gap:16px; flex-wrap:wrap; margin-bottom:56px; }
-  .contactLinks a{
-    font-family:var(--font-mono); font-size:13.5px;
-    border:1px solid rgba(245,244,239,0.18); padding:12px 20px; border-radius:4px;
-    display:flex; align-items:center; gap:8px; transition:all .2s ease;
-  }
-  .contactLinks a:hover{ border-color:var(--pass); color:var(--pass); }
-  .copyEmailBtn{
-    font-family:var(--font-mono); font-size:13.5px; color:var(--paper);
-    background:transparent; border:1px solid rgba(245,244,239,0.18); padding:12px 20px; border-radius:4px;
-    display:flex; align-items:center; gap:8px; transition:all .2s ease; cursor:pointer;
-  }
-  .copyEmailBtn:hover{ border-color:var(--pass); color:var(--pass); }
-  .copyEmailBtn .copyHint{
-    font-size:10.5px; color:var(--slate); border-left:1px solid rgba(245,244,239,0.18); padding-left:8px;
-  }
-  .copyEmailBtn.copied .copyHint{ color:var(--pass); }
-  .toast{
-    position:fixed; bottom:28px; left:50%; transform:translateX(-50%) translateY(20px);
-    background:var(--pass); color:var(--ink); font-family:var(--font-mono); font-size:13px; font-weight:600;
-    padding:12px 22px; border-radius:6px; opacity:0; pointer-events:none; transition:all .3s ease; z-index:300;
-  }
-  .toast.show{ opacity:1; transform:translateX(-50%) translateY(0); }
-  footer{
-    border-top:1px solid var(--line); padding:26px 0; text-align:center;
-    font-family:var(--font-mono); font-size:12px; color:var(--slate);
-  }
-
-  .reveal{ opacity:0; transform:translateY(18px); transition:opacity .6s ease, transform .6s ease; }
-  .reveal.in{ opacity:1; transform:translateY(0); }
+.toast{
+  position:fixed; bottom:28px; left:50%; transform:translateX(-50%) translateY(20px);
+  background:var(--pass); color:var(--bg); font-family:var(--font-mono); font-size:12.5px;
+  padding:11px 20px; border-radius:24px; opacity:0; transition:all .3s ease; z-index:500; pointer-events:none; font-weight:600;
+}
+.toast.show{ opacity:1; transform:translateX(-50%) translateY(0); }
 </style>
 </head>
 <body>
 
 <div class="scrollBar" id="scrollBar"></div>
-<div class="toast" id="toast"></div>
 
 <header class="nav" id="siteNav">
   <div class="navInner">
-    <div class="logo"><span class="logoMark">GR</span>Gopal<span class="dot">.</span>Ranjan</div>
+    <div class="logo"><div class="logoMark">&gt;_</div> Gopal Ranjan <span class="dim">/ SDET</span></div>
+    <div class="tc"><span class="rec">REC</span> <span id="tcClock">00:00:00:00</span> <span>24 FPS</span></div>
     <nav class="links">
-      <a href="#about">About</a>
-      <a href="#skills">Skills</a>
-      <a href="#experience">Experience</a>
-      <a href="#projects">Projects</a>
-      <a href="#certs">Certs</a>
-      <a href="Gopal_Ranjan_Resume.pdf" target="_blank">Resume ↗</a>
+      <a href="#about">Brief</a>
+      <a href="#curve">Trajectory</a>
+      <a href="#toolkit">Toolkit</a>
+      <a href="#experience">Timeline</a>
+      <a href="#projects">Work</a>
+      <a href="#highlights">Highlights</a>
     </nav>
-    <a href="#contact" class="navCta">Get In Touch</a>
-    <button class="burger" id="burgerBtn" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    <a href="#contact" class="navCta">Get in touch</a>
+    <button class="burger" id="burgerBtn" aria-label="Menu"><span></span><span></span><span></span></button>
   </div>
   <div class="mobilePanel" id="mobilePanel">
-    <a href="#about">About</a>
-    <a href="#skills">Skills</a>
-    <a href="#experience">Experience</a>
-    <a href="#projects">Projects</a>
-    <a href="#certs">Certs</a>
-    <a href="Gopal_Ranjan_Resume.pdf" target="_blank">Resume ↗</a>
-    <a href="#contact">Get In Touch</a>
+    <a href="#about">Brief</a>
+    <a href="#curve">Trajectory</a>
+    <a href="#toolkit">Toolkit</a>
+    <a href="#experience">Timeline</a>
+    <a href="#projects">Work</a>
+    <a href="#highlights">Highlights</a>
+    <a href="#contact">Contact</a>
   </div>
 </header>
 
 <section class="hero">
-  <div class="glowBlob"></div>
-  <div class="wrap heroGrid">
-    <div>
-      <div class="badge heroFade d1"><span class="ping"></span> OPEN TO SENIOR SDET / QE LEAD ROLES</div>
-      <h1 class="heroFade d2">Gopal Ranjan</h1>
-      <div class="role heroFade d3">Senior SDET — Playwright · Selenium · Java · TypeScript · AI-Augmented Test Automation</div>
-      <p class="lede heroFade d3">5.5+ years building test infrastructure across enterprise and healthcare platforms — most recently a GenAI Test Agent that turns a Jira ID into test cases, docs, and ready-to-run automation, cutting authoring time by over 60%.</p>
-      <div class="heroCtas heroFade d4">
-        <a href="Gopal_Ranjan_Resume.pdf" target="_blank" class="btn btnPrimary">Download Resume ↓</a>
-        <a href="#projects" class="btn btnResume">View my work →</a>
-        <a href="#contact" class="btn btnGhost">Contact me</a>
-      </div>
-      <div class="statRow heroFade d5">
-        <div class="stat"><b>5.5+</b><span>YEARS IN SDET</span></div>
-        <div class="stat"><b>3</b><span>ENTERPRISE ENGAGEMENTS</span></div>
-        <div class="stat"><b>7+</b><span>AUTOMATION FRAMEWORKS</span></div>
-      </div>
-    </div>
+  <div class="wrap">
+    <div class="heroGrid">
+      <div>
+        <div class="recStrip heroFade d1"><span class="rec">REC — LIVE</span> · Finance · Healthcare · Telecom — 3 domains, 1 standard</div>
 
-    <div class="terminalWrap heroFade d6">
-      <div class="coverageBadge">
-        <div class="ring">
-          <svg width="34" height="34" viewBox="0 0 34 34">
-            <circle cx="17" cy="17" r="14" fill="none" stroke="var(--line-light)" stroke-width="4"/>
-            <circle cx="17" cy="17" r="14" fill="none" stroke="var(--pass)" stroke-width="4"
-              stroke-dasharray="88" stroke-dashoffset="9" stroke-linecap="round"/>
-          </svg>
+        <h1 class="heroName heroFade d2"><span class="l1">Gopal</span><span class="l2">Ranjan</span></h1>
+
+        <div class="heroHandle heroFade d3">$ ./<b>GopalRanjan</b> — Senior SDET</div>
+
+        <p class="lede heroFade d3">I architect test automation frameworks that turn manual chaos into confidence. Sole QA engineer across three domains, one GenAI Agent that rewired how a team writes tests, and a track record that only trends up.</p>
+
+        <div class="heroCtas heroFade d4">
+          <a href="#experience" class="btn btnPrimary">View the timeline →</a>
+          <a href="#contact" class="btn btnGhost">Contact me</a>
         </div>
-        <div><b>90%+</b><span>AUTOMATION COVERAGE</span></div>
+
+        <div class="statRow heroFade d5">
+          <div class="stat"><b>5.5<sup>+</sup></b><span>Years Shipping</span></div>
+          <div class="stat"><b>60<sup>%+</sup></b><span>Faster Authoring</span></div>
+          <div class="stat"><b>3<sup>+</sup></b><span>Domains Mastered</span></div>
+        </div>
       </div>
-      <div class="terminal">
-        <div class="terminalBar">
-          <span class="tbDot r"></span><span class="tbDot y"></span><span class="tbDot g"></span>
-          <span>genai-test-agent — zsh</span>
+
+      <div class="scrubCard heroFade d4">
+        <div class="scrubHead">
+          <div class="scrubTitle"><span class="liveDot"></span>DEFECT DETECTION · RELEASE-BY-RELEASE</div>
+          <div class="scrubMeta">
+            <div><b>R6</b><span>Release</span></div>
+            <div><b>00:10</b><span>Frame</span></div>
+            <div><b>0</b><span>Critical Bugs</span></div>
+          </div>
         </div>
-        <div class="terminalBody" id="termBody"></div>
+        <div class="scrubChartBox">
+          <svg viewBox="0 0 520 220" width="100%">
+            <defs>
+              <linearGradient id="heroFill" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#3EE8A8" stop-opacity="0.22"/>
+                <stop offset="100%" stop-color="#3EE8A8" stop-opacity="0"/>
+              </linearGradient>
+            </defs>
+            <g stroke="rgba(246,245,240,0.06)" stroke-width="1">
+              <line x1="10" y1="60" x2="510" y2="60"/>
+              <line x1="10" y1="115" x2="510" y2="115"/>
+              <line x1="10" y1="170" x2="510" y2="170"/>
+            </g>
+            <path d="M10,70 C 60,55 110,120 160,150 C 210,175 260,150 310,110 C 360,80 410,58 460,52 L 510,48 L510,190 L10,190 Z" fill="url(#heroFill)"/>
+            <path d="M10,70 C 60,55 110,120 160,150 C 210,175 260,150 310,110 C 360,80 410,58 460,52 L 510,48" fill="none" stroke="#3EE8A8" stroke-width="2.5"/>
+            <line x1="175" y1="60" x2="175" y2="190" stroke="#EC6B5F" stroke-width="1" stroke-dasharray="3,4"/>
+            <circle cx="175" cy="158" r="5" fill="#EC6B5F"/>
+          </svg>
+          <div class="scrubAnnotation" style="left:20%; top:64%;">↓ OptumRx ramp-up</div>
+        </div>
+        <div class="frameStrip">
+          <div class="frameTab">ADP</div>
+          <div class="frameTab">Cog</div>
+          <div class="frameTab">Cog</div>
+          <div class="frameTab active">TCS</div>
+          <div class="frameTab">TCS</div>
+          <div class="frameTab">TCS</div>
+        </div>
+        <div class="scrubHint">drag across releases to scrub →</div>
       </div>
     </div>
   </div>
 </section>
-
-<div class="valueStrip">
-  <div class="valueGrid">
-    <div class="valueItem">
-      <span class="vIcon">▸</span>
-      <div><b>Ships AI-augmented QE</b><span>Not a pivot — automation pushed one layer left. GenAI Test Agent already live in production.</span></div>
-    </div>
-    <div class="valueItem">
-      <span class="vIcon">▸</span>
-      <div><b>Owns the full lifecycle solo</b><span>Sole QA across two of three most recent engagements — no framework built without me.</span></div>
-    </div>
-    <div class="valueItem">
-      <span class="vIcon">▸</span>
-      <div><b>Ramps fast, ships clean</b><span>60%+ faster authoring, zero critical prod defects, 20+ caught pre-release.</span></div>
-    </div>
-  </div>
-</div>
 
 <section id="about">
   <div class="wrap">
-    <div class="eyebrow">01 / about</div>
-    <h2 class="sectionTitle reveal">Quality is a system you architect, not a phase you run.</h2>
+    <div class="secHead"><span class="secNum">01</span><span class="secTag">The Brief</span><span class="secTC">TC 00:00:18:12</span></div>
+    <h2 class="sectionTitle reveal">The engineer, <em>not the résumé.</em></h2>
+
     <div class="aboutGrid">
       <div class="reveal">
-        <p>I'm a results-driven SDET with 5.5+ years designing and scaling test infrastructure — from Playwright/TypeScript frameworks to Serenity BDD and API automation with Rest Assured. I've owned the full testing lifecycle solo, more than once, across banking-adjacent, telecom, and healthcare platforms.</p>
-        <p>My current differentiator is a GenAI Test Agent I built at ADP: it takes a Jira story ID and autonomously generates test cases, Confluence/Jira documentation, and ready-to-run Playwright scripts — cutting test authoring time by 60%+. I've caught 20+ critical defects pre-release across engagements by pairing that automation with disciplined API and performance testing.</p>
-        <p>I hold an M.Tech from NIT Allahabad and a B.Tech from CUSAT, Kerala — and I care about shipping test suites that engineers actually trust.</p>
+        <p>I'm a Senior SDET at ADP, Hyderabad — the sole QA engineer inside a cross-functional POD, which means I own quality end-to-end: strategy, framework architecture, execution, and the defect story that goes to leadership.</p>
+        <p>My differentiator isn't just automation coverage — it's the GenAI Test Agent I built at ADP, unprompted, because manual test authoring was the bottleneck. It ingests a Jira story ID and generates test cases, Confluence documentation, and ready-to-run Playwright scripts, cutting authoring time by more than 60%.</p>
+        <p>Before ADP: a healthcare/PBM engagement at Cognizant (client: UHG OptumRx) where I built a Serenity BDD framework from scratch, and three years at TCS on British Telecom, progressing from QA Engineer to Test Team Lead.</p>
+        <p>That discipline isn't new — it traces back to being an NCC Cadet in school, where precision, drills, and showing up regardless of conditions were non-negotiable. It's the same standard I hold my test suites to.</p>
+        <div class="codeBlock">
+<span class="c">// current_status.ts</span><br>
+<span class="k">const</span> engineer = {<br>
+&nbsp;&nbsp;role: <span class="s">"Senior SDET"</span>,<br>
+&nbsp;&nbsp;stack: [<span class="s">"Playwright"</span>, <span class="s">"Selenium"</span>, <span class="s">"Java"</span>, <span class="s">"TypeScript"</span>],<br>
+&nbsp;&nbsp;differentiator: <span class="s">"GenAI Test Agent — built unasked"</span>,<br>
+&nbsp;&nbsp;openTo: <span class="s">"Senior SDET / QE Lead roles"</span><br>
+};
+        </div>
       </div>
       <div class="aboutSide reveal">
-        <div class="infoRow"><span>ROLE</span><span>Senior SDET</span></div>
-        <div class="infoRow"><span>EXPERIENCE</span><span>5.5+ years</span></div>
-        <div class="infoRow"><span>BASED IN</span><span>Hyderabad, India</span></div>
-        <div class="infoRow"><span>CURRENT</span><span>ADP — GenAI Test Agent</span></div>
-        <div class="infoRow"><span>EDUCATION</span><span>M.Tech, NIT Allahabad</span></div>
-        <div class="infoRow"><span>PREV. EDU</span><span>B.Tech, CUSAT Kerala</span></div>
+        <div class="infoRow"><span>Location</span><span>Hyderabad, India</span></div>
+        <div class="infoRow"><span>Education</span><span>M.Tech — NIT Allahabad</span></div>
+        <div class="infoRow"><span>Focus</span><span>AI-Augmented Test Automation</span></div>
+        <div class="infoRow"><span>Experience</span><span>5.5+ years</span></div>
+        <div class="infoRow"><span>Current Role</span><span>SDET, ADP (sole QA in POD)</span></div>
+        <div class="infoRow"><span>Status</span><span style="color:var(--pass)">Shipping, always</span></div>
+        <div class="infoRow"><span>Discipline</span><span>NCC Cadet, School Years</span></div>
       </div>
     </div>
   </div>
 </section>
 
-<section id="skills" style="background:var(--paper-dim);">
+<section id="curve" style="background:var(--bg-soft);">
   <div class="wrap">
-    <div class="eyebrow">02 / skills</div>
-    <h2 class="sectionTitle reveal">Toolkit built for AI-augmented, enterprise-scale testing.</h2>
-    <p class="sectionSub reveal">Automation frameworks, languages, and AI-assisted engineering, spanning UI, API, performance, and CI/CD.</p>
+    <div class="secHead"><span class="secNum">02</span><span class="secTag">The Trajectory</span><span class="secTC">TC 00:00:42:00</span></div>
+    <h2 class="sectionTitle reveal">Every checkpoint below is real — <em>the line only climbs.</em></h2>
+    <p class="sectionSub reveal">No plateau, no drop-off. Read the curve as a career: each point is a promotion, a framework shipped from zero, or a defect count that hit zero.</p>
 
-    <div class="skillsGrid reveal">
-      <div class="skillCard">
-        <h4>Automation</h4>
-        <div class="chipRow">
-          <span class="chip">Playwright (TS/JS)</span><span class="chip">Selenium WebDriver</span>
-          <span class="chip">Serenity BDD</span><span class="chip">Cucumber BDD</span><span class="chip">AccelQ</span>
-        </div>
+    <div class="curveWrap reveal">
+      <div class="curveSvgBox">
+        <svg viewBox="0 0 900 300" width="100%" style="min-width:640px;">
+          <defs>
+            <linearGradient id="areaFill" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#3EE8A8" stop-opacity="0.18"/>
+              <stop offset="100%" stop-color="#3EE8A8" stop-opacity="0"/>
+            </linearGradient>
+          </defs>
+          <g stroke="rgba(246,245,240,0.06)" stroke-width="1">
+            <line x1="30" y1="230" x2="870" y2="230"/>
+            <line x1="30" y1="170" x2="870" y2="170" stroke-dasharray="2,5"/>
+            <line x1="30" y1="110" x2="870" y2="110" stroke-dasharray="2,5"/>
+            <line x1="30" y1="50" x2="870" y2="50" stroke-dasharray="2,5"/>
+          </g>
+          <path d="M30,80 C 240,135 480,205 870,225" fill="none" stroke="#EC6B5F" stroke-width="1.5" stroke-dasharray="5,5" opacity="0.5"/>
+          <path d="M30,205 C 170,188 210,148 310,128 C 410,108 450,80 550,66 C 650,52 710,34 870,30 L870,230 L30,230 Z" fill="url(#areaFill)"/>
+          <path d="M30,205 C 170,188 210,148 310,128 C 410,108 450,80 550,66 C 650,52 710,34 870,30" fill="none" stroke="#3EE8A8" stroke-width="2.5"/>
+          <circle cx="30" cy="205" r="5" fill="#3EE8A8"/>
+          <circle cx="310" cy="128" r="5" fill="#3EE8A8"/>
+          <circle cx="450" cy="80" r="5" fill="#F0B15C"/>
+          <circle cx="650" cy="52" r="5" fill="#3EE8A8"/>
+          <circle cx="870" cy="30" r="6" fill="#3EE8A8"/>
+          <text x="30" y="255" fill="#5A6270" font-family="IBM Plex Mono" font-size="11">May 2021</text>
+          <text x="280" y="255" fill="#5A6270" font-family="IBM Plex Mono" font-size="11">2023</text>
+          <text x="420" y="255" fill="#5A6270" font-family="IBM Plex Mono" font-size="11">Aug 2024</text>
+          <text x="620" y="255" fill="#5A6270" font-family="IBM Plex Mono" font-size="11">Aug 2025</text>
+          <text x="800" y="255" fill="#5A6270" font-family="IBM Plex Mono" font-size="11">2026</text>
+          <text x="36" y="196" fill="#F6F5F0" font-family="IBM Plex Mono" font-size="10.5">TCS · QA Engineer</text>
+          <text x="316" y="122" fill="#F6F5F0" font-family="IBM Plex Mono" font-size="10.5">TCS · Test Team Lead</text>
+          <text x="456" y="74" fill="#F6F5F0" font-family="IBM Plex Mono" font-size="10.5">Cognizant · OptumRx</text>
+          <text x="586" y="46" fill="#F6F5F0" font-family="IBM Plex Mono" font-size="10.5">ADP · GenAI Agent shipped</text>
+          <text x="742" y="24" fill="#F6F5F0" font-family="IBM Plex Mono" font-size="10.5">Momentum: unbroken</text>
+        </svg>
       </div>
-      <div class="skillCard">
-        <h4>Languages</h4>
-        <div class="chipRow">
-          <span class="chip">Java</span><span class="chip">TypeScript</span><span class="chip">Python</span><span class="chip">JavaScript</span>
-        </div>
-      </div>
-      <div class="skillCard">
-        <h4>AI / GenAI</h4>
-        <div class="chipRow">
-          <span class="chip">GitHub Copilot</span><span class="chip">Amazon Q</span>
-          <span class="chip">GenAI Test Agents</span><span class="chip">Prompt Engineering for QA</span>
-        </div>
-      </div>
-      <div class="skillCard">
-        <h4>API &amp; Performance</h4>
-        <div class="chipRow">
-          <span class="chip">Rest Assured</span><span class="chip">Postman</span><span class="chip">JMeter</span><span class="chip">Load Testing</span>
-        </div>
-      </div>
-      <div class="skillCard">
-        <h4>Frameworks</h4>
-        <div class="chipRow">
-          <span class="chip">TestNG</span><span class="chip">Pytest</span><span class="chip">POM</span>
-          <span class="chip">Hybrid</span><span class="chip">Data-Driven</span><span class="chip">TDD / BDD / ATDD</span>
-        </div>
-      </div>
-      <div class="skillCard">
-        <h4>CI/CD &amp; VCS</h4>
-        <div class="chipRow">
-          <span class="chip">Jenkins</span><span class="chip">GitHub Actions</span><span class="chip">CATS</span>
-          <span class="chip">Git / GitHub / Bitbucket</span><span class="chip">Docker (basic)</span>
-        </div>
-      </div>
-      <div class="skillCard">
-        <h4>Test Management</h4>
-        <div class="chipRow">
-          <span class="chip">JIRA</span><span class="chip">Zephyr</span><span class="chip">X-Ray</span><span class="chip">Rally</span><span class="chip">Splunk</span>
-        </div>
-      </div>
-      <div class="skillCard">
-        <h4>Databases</h4>
-        <div class="chipRow">
-          <span class="chip">MySQL</span><span class="chip">MongoDB</span><span class="chip">IRIS</span><span class="chip">RxClaim</span>
-        </div>
-      </div>
-      <div class="skillCard">
-        <h4>Cloud &amp; More</h4>
-        <div class="chipRow">
-          <span class="chip">AWS (basic)</span><span class="chip">Agile-Scrum</span><span class="chip">POD Model</span>
-          <span class="chip">STLC / SDLC</span><span class="chip">Microservices Testing</span>
-        </div>
+      <div class="curveLegend">
+        <span><span class="dot pass"></span>Gopal — momentum retained</span>
+        <span><span class="dot amber"></span>Domain switch: healthcare/PBM (OptumRx)</span>
+        <span style="color:var(--red)">┈┈ Typical career plateau</span>
       </div>
     </div>
   </div>
 </section>
 
-<section id="experience">
+<section id="toolkit">
   <div class="wrap">
-    <div class="eyebrow">03 / experience</div>
-    <h2 class="sectionTitle reveal">Where I've shipped quality.</h2>
-    <p class="sectionSub reveal">Every stage below is a real engagement — sole QA ownership in two of three, plus 20+ critical defects caught pre-release along the way.</p>
+    <div class="secHead"><span class="secNum">03</span><span class="secTag">The Toolkit</span><span class="secTC">TC 00:01:09:08</span></div>
+    <h2 class="sectionTitle reveal">Plugins on the <em>rack.</em></h2>
+
+    <div class="toolkitGrid">
+      <div class="toolCard reveal"><h4>Languages</h4><span class="count">04 loaded</span>
+        <div class="chipRow"><span class="chip">Java</span><span class="chip">TypeScript</span><span class="chip">Python</span><span class="chip">JavaScript</span></div>
+      </div>
+      <div class="toolCard reveal"><h4>Automation Core</h4><span class="count">core stack</span>
+        <div class="chipRow"><span class="chip">Playwright</span><span class="chip">Selenium</span></div>
+      </div>
+      <div class="toolCard reveal"><h4>AI / GenAI</h4><span class="count">differentiator</span>
+        <div class="chipRow"><span class="chip">GitHub Copilot</span><span class="chip">Amazon Q</span><span class="chip">GenAI Test Agents</span><span class="chip">Prompt Engineering</span></div>
+      </div>
+      <div class="toolCard reveal"><h4>Frameworks</h4><span class="count">06 modules</span>
+        <div class="chipRow"><span class="chip">TestNG</span><span class="chip">Pytest</span><span class="chip">POM</span><span class="chip">Hybrid</span><span class="chip">Data-Driven</span><span class="chip">TDD/BDD/ATDD</span></div>
+      </div>
+      <div class="toolCard reveal"><h4>API &amp; Performance</h4><span class="count">04 tools</span>
+        <div class="chipRow"><span class="chip">Rest Assured</span><span class="chip">Postman</span><span class="chip">JMeter</span><span class="chip">Load Testing</span></div>
+      </div>
+      <div class="toolCard reveal"><h4>CI/CD &amp; VCS</h4><span class="count">pipelines</span>
+        <div class="chipRow"><span class="chip">Jenkins</span><span class="chip">GitHub Actions</span><span class="chip">CATS</span><span class="chip">Git/GitHub</span><span class="chip">Docker</span></div>
+      </div>
+      <div class="toolCard reveal"><h4>Test Management</h4><span class="count">05 tools</span>
+        <div class="chipRow"><span class="chip">JIRA</span><span class="chip">Zephyr</span><span class="chip">X-Ray</span><span class="chip">Rally</span><span class="chip">Splunk</span></div>
+      </div>
+      <div class="toolCard reveal"><h4>Databases</h4><span class="count">04 stores</span>
+        <div class="chipRow"><span class="chip">MySQL</span><span class="chip">MongoDB</span><span class="chip">IRIS</span><span class="chip">RxClaim</span></div>
+      </div>
+      <div class="toolCard reveal"><h4>Cloud &amp; More</h4><span class="count">practice</span>
+        <div class="chipRow"><span class="chip">AWS (basic)</span><span class="chip">Agile-Scrum</span><span class="chip">POD Model</span><span class="chip">STLC/SDLC</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="experience" style="background:var(--bg-soft);">
+  <div class="wrap">
+    <div class="secHead"><span class="secNum">04</span><span class="secTag">The Timeline</span><span class="secTC">TC 00:01:36:16</span></div>
+    <h2 class="sectionTitle reveal">Where I've <em>shipped quality.</em></h2>
+    <p class="sectionSub reveal">Sole QA ownership in two of three engagements, plus 20+ critical defects caught pre-release along the way.</p>
 
     <div class="pipeline">
       <div class="stage reveal">
         <div class="stageNode"></div>
-        <div class="stageHead">
-          <h3>ADP — Hyderabad, India</h3>
-          <span class="stageDate">Aug 2025 – Present</span>
-        </div>
-        <div class="stageRole">Software Development Engineer in Test (SDET) · Sole QA in a cross-functional POD</div>
-        <ul>
-          <li>Built a GenAI Test Agent (GitHub Copilot + Playwright + TypeScript) that ingests a Jira ID and auto-generates test cases, documentation, and ready-to-run Playwright scripts — cutting authoring time by 60%+.</li>
-          <li>Architected a POM-based Playwright + TypeScript test infrastructure from scratch; cut end-to-end execution time by 56% and improved defect detection by 40%.</li>
-          <li>Designed REST API validation strategy via Rest Assured &amp; Postman; added Splunk-based observability for proactive defect detection.</li>
-          <li>Owned full defect lifecycle in JIRA/X-Ray — zero critical production defects across all release cycles.</li>
-        </ul>
-        <div class="chipRow">
-          <span class="chip">Playwright</span><span class="chip">TypeScript</span><span class="chip">GitHub Copilot</span>
-          <span class="chip">Rest Assured</span><span class="chip">Splunk</span><span class="chip">Maven</span><span class="chip">TestNG</span>
+        <div class="stageCard">
+          <div class="stageMeta"><span>Aug 2025 — Present</span><span class="domainTag finance">● Finance Domain</span></div>
+          <div class="stageHead"><h3>ADP</h3><span class="stageDate">Hyderabad, India</span></div>
+          <div class="stageRole">Software Development Engineer in Test (SDET) · Sole QA in a cross-functional POD</div>
+          <ul>
+            <li>Built a GenAI Test Agent (GitHub Copilot + Playwright + TypeScript) that ingests a Jira ID and auto-generates test cases, documentation, and ready-to-run Playwright scripts — cutting authoring time by 60%+.</li>
+            <li>Architected a POM-based Playwright + TypeScript test infrastructure from scratch; cut end-to-end execution time by 56% and improved defect detection by 40%.</li>
+            <li>Designed REST API validation strategy via Rest Assured &amp; Postman; added Splunk-based observability for proactive defect detection.</li>
+            <li>Owned full defect lifecycle in JIRA/X-Ray — zero critical production defects across all release cycles.</li>
+          </ul>
+          <div class="chipRow"><span class="chip">Playwright</span><span class="chip">TypeScript</span><span class="chip">GitHub Copilot</span><span class="chip">Rest Assured</span><span class="chip">Splunk</span><span class="chip">Maven</span><span class="chip">TestNG</span></div>
         </div>
       </div>
 
       <div class="stage reveal">
         <div class="stageNode"></div>
-        <div class="stageHead">
-          <h3>Cognizant Technology Solutions — Bengaluru, India</h3>
-          <span class="stageDate">Aug 2024 – Aug 2025</span>
-        </div>
-        <div class="stageRole">SDET · Client: UHG OptumRx (Healthcare) · Sole QA engineer</div>
-        <ul>
-          <li>Designed and built a Serenity BDD framework (Selenium + Rest Assured + Cucumber) from scratch — 90%+ automation coverage, 70% reduction in regression cycle time.</li>
-          <li>Architected and executed JMeter performance tests, resolving critical throughput bottlenecks; zero critical production defects across six consecutive sprints.</li>
-          <li>Implemented shift-left testing, integrating automated checks into CI/CD to catch defects at the earliest SDLC stage.</li>
-        </ul>
-        <div class="chipRow">
-          <span class="chip">Java</span><span class="chip">Selenium</span><span class="chip">Serenity BDD</span><span class="chip">Cucumber</span>
-          <span class="chip">JMeter</span><span class="chip">Rally</span><span class="chip">AccelQ</span>
+        <div class="stageCard">
+          <div class="stageMeta"><span>Aug 2024 — Aug 2025</span><span class="domainTag healthcare">● Healthcare Domain</span></div>
+          <div class="stageHead"><h3>Cognizant Technology Solutions</h3><span class="stageDate">Bengaluru, India</span></div>
+          <div class="stageRole">SDET · Client: UHG OptumRx · Sole QA engineer</div>
+          <ul>
+            <li>Designed and built a Serenity BDD framework (Selenium + Rest Assured + Cucumber) from scratch — 90%+ automation coverage, 70% reduction in regression cycle time.</li>
+            <li>Architected and executed JMeter performance tests, resolving critical throughput bottlenecks; zero critical production defects across six consecutive sprints.</li>
+            <li>Implemented shift-left testing, integrating automated checks into CI/CD to catch defects at the earliest SDLC stage.</li>
+          </ul>
+          <div class="chipRow"><span class="chip">Java</span><span class="chip">Selenium</span><span class="chip">Serenity BDD</span><span class="chip">Cucumber</span><span class="chip">JMeter</span><span class="chip">Rally</span><span class="chip">AccelQ</span></div>
         </div>
       </div>
 
       <div class="stage reveal">
         <div class="stageNode"></div>
-        <div class="stageHead">
-          <h3>Tata Consultancy Services — Bengaluru, India</h3>
-          <span class="stageDate">May 2021 – Aug 2024</span>
-        </div>
-        <div class="stageRole">QA Engineer → Test Team Lead · Client: British Telecom (BT Global Services)</div>
-        <ul>
-          <li>Progressed from QA Engineer to Test Team Lead, leading end-to-end automation strategy for BT Global — boosted testing efficiency by 25% and cut regression cycle time by 45% through framework optimization.</li>
-          <li>Architected a Jenkins-based CI/CD test infrastructure (CATS) from the ground up, enabling nightly automated regression runs and parallel execution across UI, API, and performance suites.</li>
-          <li>Built end-to-end UI automation with Selenium WebDriver + Cucumber BDD (Java) and API frameworks using Rest Assured, Postman, and Python + Pytest.</li>
-          <li>Managed and mentored a team of automation engineers; ran PR reviews and enforced Selenium/BDD best practices, delivering a 35% reduction in manual testing effort and consistent on-time releases.</li>
-        </ul>
-        <div class="chipRow">
-          <span class="chip">Java</span><span class="chip">Python</span><span class="chip">Selenium</span><span class="chip">Cucumber BDD</span>
-          <span class="chip">Pytest</span><span class="chip">Jenkins</span><span class="chip">CATS</span><span class="chip">MongoDB</span>
+        <div class="stageCard">
+          <div class="stageMeta"><span>May 2021 — Aug 2024</span><span class="domainTag telecom">● Telecom Domain</span></div>
+          <div class="stageHead"><h3>Tata Consultancy Services</h3><span class="stageDate">Bengaluru, India</span></div>
+          <div class="stageRole">QA Engineer → Test Team Lead · Client: BT (British Telecom Global Services)</div>
+          <ul>
+            <li>Progressed from QA Engineer to Test Team Lead, leading end-to-end automation strategy for BT Global — boosted testing efficiency by 25% and cut regression cycle time by 45% through framework optimization.</li>
+            <li>Architected a Jenkins-based CI/CD test infrastructure (CATS) from the ground up, enabling nightly automated regression runs and parallel execution across UI, API, and performance suites.</li>
+            <li>Built end-to-end UI automation with Selenium WebDriver + Cucumber BDD (Java) and API frameworks using Rest Assured, Postman, and Python + Pytest.</li>
+            <li>Managed and mentored a team of automation engineers; ran PR reviews and enforced Selenium/BDD best practices, delivering a 35% reduction in manual testing effort and consistent on-time releases.</li>
+          </ul>
+          <div class="chipRow"><span class="chip">Java</span><span class="chip">Python</span><span class="chip">Selenium</span><span class="chip">Cucumber BDD</span><span class="chip">Pytest</span><span class="chip">Jenkins</span><span class="chip">CATS</span><span class="chip">MongoDB</span></div>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<section id="projects" style="background:var(--paper-dim);">
+<section id="projects">
   <div class="wrap">
-    <div class="eyebrow">04 / projects</div>
-    <h2 class="sectionTitle reveal">Selected work.</h2>
-    <p class="sectionSub reveal">Frameworks and systems built from scratch, not configured from a template.</p>
+    <div class="secHead"><span class="secNum">05</span><span class="secTag">Selected Work</span><span class="secTC">TC 00:02:02:00</span></div>
+    <h2 class="sectionTitle reveal">Frameworks built <em>from scratch,</em> not configured from a template.</h2>
 
     <div class="projGrid">
-
       <div class="featuredCard reveal">
-        <div class="featuredInner">
-          <div class="featuredBadge">★ Featured Project</div>
-          <h3>GenAI Test Agent</h3>
-          <p class="desc">Ingests a Jira story ID and autonomously generates test cases, Confluence/Jira documentation, and ready-to-run Playwright scripts — turning a full day of manual test authoring into minutes.</p>
-
-          <div class="metricRow">
-            <span class="metricBadge"><span class="num">60%+</span> faster authoring</span>
-            <span class="metricBadge"><span class="num">40%</span> better defect detection</span>
-            <span class="metricBadge"><span class="num">0</span> critical prod defects</span>
-          </div>
-
-          <div class="archFlow">
-            <div class="archStep">Jira Story ID</div><div class="archArrow">→</div>
-            <div class="archStep">AI Agent (Copilot)</div><div class="archArrow">→</div>
-            <div class="archStep">Test Cases</div><div class="archArrow">→</div>
-            <div class="archStep">Playwright Scripts</div><div class="archArrow">→</div>
-            <div class="archStep">Execution + Docs</div>
-          </div>
-
-          <div class="chipRow"><span class="chip">GitHub Copilot</span><span class="chip">Playwright</span><span class="chip">TypeScript</span></div>
-
-          <div class="projLinks">
-            <a href="https://github.com/GopalRanjan/AIAgents" target="_blank" rel="noopener" class="primary">GitHub ↗</a>
-          </div>
+        <div class="featuredBadge">★ Featured Project</div>
+        <h3>GenAI Test Agent</h3>
+        <p class="desc">Ingests a Jira story ID and autonomously generates test cases, Confluence/Jira documentation, and ready-to-run Playwright scripts — turning a full day of manual test authoring into minutes.</p>
+        <div class="metricRow">
+          <span class="metricBadge"><span class="num">60%+</span> faster authoring</span>
+          <span class="metricBadge"><span class="num">40%</span> better defect detection</span>
+          <span class="metricBadge"><span class="num">0</span> critical prod defects</span>
         </div>
+        <div class="archFlow">
+          <div class="archStep">Jira Story ID</div><div class="archArrow">→</div>
+          <div class="archStep">AI Agent (Copilot)</div><div class="archArrow">→</div>
+          <div class="archStep">Test Cases</div><div class="archArrow">→</div>
+          <div class="archStep">Playwright Scripts</div><div class="archArrow">→</div>
+          <div class="archStep">Execution + Docs</div>
+        </div>
+        <div class="chipRow"><span class="chip">GitHub Copilot</span><span class="chip">Playwright</span><span class="chip">TypeScript</span></div>
+        <div class="projLinks" style="margin-top:18px;"><a href="https://github.com/GopalRanjan/AIAgents" target="_blank" rel="noopener">GitHub ↗</a></div>
       </div>
 
       <div class="projCard reveal">
@@ -823,27 +655,32 @@
         </div>
         <div class="chipRow"><span class="chip">Jenkins</span><span class="chip">CATS</span><span class="chip">Git</span></div>
       </div>
-
     </div>
   </div>
 </section>
 
-<section id="certs">
+<section id="highlights" style="background:var(--bg-soft);">
   <div class="wrap">
-    <div class="eyebrow">05 / certifications &amp; awards</div>
-    <h2 class="sectionTitle reveal">Recognized, credentialed, and still learning.</h2>
-    <div class="certs">
-      <div class="reveal">
-        <div class="certsLabel">Certifications</div>
+    <div class="secHead"><span class="secNum">06</span><span class="secTag">Highlights</span><span class="secTC">TC 00:02:31:00</span></div>
+    <h2 class="sectionTitle reveal">Recognized, credentialed, <em>and still learning.</em></h2>
+
+    <div class="highlightGrid">
+      <div class="hlCard reveal"><b>5.5+</b><span>Years shipping quality</span></div>
+      <div class="hlCard reveal"><b>60%+</b><span>Faster authoring via GenAI Agent</span></div>
+      <div class="hlCard reveal"><b>90%+</b><span>Automation coverage, OptumRx</span></div>
+      <div class="hlCard reveal"><b>20+</b><span>Critical defects caught pre-release</span></div>
+    </div>
+
+    <div class="certAwardGrid">
+      <div class="certAwardCard reveal">
+        <div class="certsLabel">Beyond the Code</div>
         <ul>
-          <li>GenAI &amp; AI Agents for QA</li>
-          <li>Selenium &amp; Java Testing</li>
-          <li>API &amp; Performance Testing</li>
-          <li>SelectorsHub Certified</li>
-          <li>Microsoft Diploma in Computer Applications</li>
+          <li>NCC Cadet — school years, where discipline and precision became non-negotiable</li>
+          <li>Domain range: Finance (ADP), Healthcare (OptumRx), Telecom (BT)</li>
+          <li>M.Tech, NIT Allahabad</li>
         </ul>
       </div>
-      <div class="reveal">
+      <div class="certAwardCard reveal">
         <div class="certsLabel">Awards</div>
         <ul>
           <li>Team Award — AI-DLC Agent (contributed the testing agent)</li>
@@ -853,15 +690,25 @@
           <li>Service &amp; Commitment Award</li>
         </ul>
       </div>
+      <div class="certAwardCard reveal">
+        <div class="certsLabel">Certifications</div>
+        <ul>
+          <li>GenAI &amp; AI Agents for QA</li>
+          <li>Selenium &amp; Java Testing</li>
+          <li>API &amp; Performance Testing</li>
+          <li>SelectorsHub Certified</li>
+          <li>Microsoft Diploma in Computer Applications</li>
+        </ul>
+      </div>
     </div>
   </div>
 </section>
 
 <section id="contact" class="contactSection">
-  <div class="wrap contactInner">
-    <div class="eyebrow">06 / contact</div>
-    <h2>Let's build test infrastructure that engineers actually trust.</h2>
-    <p>Open to Senior SDET and Quality Engineering Lead roles. Happy to walk through the GenAI Test Agent in detail.</p>
+  <div class="wrap">
+    <div class="secHead"><span class="secNum">07</span><span class="secTag">Contact</span></div>
+    <h2>Test infrastructure <em>engineers actually trust.</em></h2>
+    <p>Three domains. One standard. If you've read this far, you already know what I bring to a release cycle — let's talk about the next one.</p>
     <div class="contactLinks">
       <button type="button" class="copyEmailBtn" id="copyEmailBtn" data-email="sdet.gopalranjan@gmail.com">✉ sdet.gopalranjan@gmail.com <span class="copyHint">Copy</span></button>
       <a href="tel:+919847519921">☎ +91-9847519921</a>
@@ -871,64 +718,27 @@
     </div>
   </div>
   <footer>
-    Gopal Ranjan — Senior SDET · Hyderabad, India · © 2026
+    RENDER COMPLETE · Gopal Ranjan — Senior SDET · Hyderabad, India · © 2026
   </footer>
 </section>
 
+<div class="toast" id="toast"></div>
+
 <script>
-  // Terminal typing animation
-  const lines = [
-    { html: '<span class="prompt">$</span> <span class="path">run</span> genai-test-agent --candidate gopal-ranjan', pause: 400 },
-    { html: '<span class="dim">Resolving Jira ID → generating test artifacts...</span>', pause: 500 },
-    { html: '<span class="passLine">✓</span> 5.5+ years SDET experience', pause: 250 },
-    { html: '<span class="passLine">✓</span> GenAI Test Agent shipped — 60%+ faster authoring', pause: 250 },
-    { html: '<span class="passLine">✓</span> Playwright · Selenium · Java · TypeScript', pause: 250 },
-    { html: '<span class="passLine">✓</span> 20+ critical defects caught pre-release', pause: 250 },
-    { html: '<span class="passLine">✓</span> M.Tech, NIT Allahabad', pause: 250 },
-    { html: '<span class="dim">5 passed, 0 failed, 0 skipped</span>', pause: 300 },
-    { html: '<span class="passLine" style="font-weight:600;">BUILD PASSED</span> <span class="cursor"></span>', pause: 0 }
-  ];
+  const tcClock = document.getElementById('tcClock');
+  let frame = 0;
+  setInterval(() => {
+    frame++;
+    const f = frame % 24, s = Math.floor(frame/24)%60, m = Math.floor(frame/(24*60))%60, h = Math.floor(frame/(24*60*60))%24;
+    const pad = n => String(n).padStart(2,'0');
+    tcClock.textContent = `${pad(h)}:${pad(m)}:${pad(s)}:${pad(f)}`;
+  }, 1000/24);
 
-  const termBody = document.getElementById('termBody');
-  let lineIndex = 0;
-
-  function typeLine(onDone){
-    if(lineIndex >= lines.length){ onDone && onDone(); return; }
-    const { html, pause } = lines[lineIndex];
-    const lineEl = document.createElement('div');
-    termBody.appendChild(lineEl);
-    const tmpEl = document.createElement('div');
-    tmpEl.innerHTML = html;
-    const fullText = tmpEl.textContent;
-    let charIndex = 0;
-    const hasMarkup = /</.test(html);
-    if (hasMarkup) {
-      lineEl.innerHTML = html;
-      lineIndex++;
-      setTimeout(() => typeLine(onDone), pause + 260);
-    } else {
-      const typeInterval = setInterval(() => {
-        lineEl.textContent = fullText.slice(0, ++charIndex);
-        if(charIndex >= fullText.length){
-          clearInterval(typeInterval);
-          lineIndex++;
-          setTimeout(() => typeLine(onDone), pause);
-        }
-      }, 18);
-    }
-  }
-
-  window.addEventListener('load', () => {
-    setTimeout(() => typeLine(), 400);
-  });
-
-  // Scroll reveal
   const revealObserver = new IntersectionObserver((entries) => {
     entries.forEach(entry => { if(entry.isIntersecting){ entry.target.classList.add('in'); revealObserver.unobserve(entry.target); } });
   }, { threshold: 0.12 });
   document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
 
-  // Scroll progress bar + nav shadow
   const scrollBar = document.getElementById('scrollBar');
   const siteNav = document.getElementById('siteNav');
   window.addEventListener('scroll', () => {
@@ -938,7 +748,6 @@
     siteNav.classList.toggle('scrolled', scrollTop > 8);
   });
 
-  // Mobile menu toggle
   const burgerBtn = document.getElementById('burgerBtn');
   const mobilePanel = document.getElementById('mobilePanel');
   burgerBtn.addEventListener('click', () => {
@@ -950,7 +759,6 @@
     mobilePanel.classList.remove('open');
   }));
 
-  // Copy email to clipboard
   const copyBtn = document.getElementById('copyEmailBtn');
   const toast = document.getElementById('toast');
   copyBtn.addEventListener('click', () => {
